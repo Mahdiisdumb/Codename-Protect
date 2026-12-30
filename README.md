@@ -1,3 +1,5 @@
+> **© 2026 Mahdi Studios (mahdiisdumb) — View Only / All Rights Reserved.**
+
 # Codename-Protect
 
 **Codename-Protect** is a survival horror game where your mission is simple but terrifying: **protect five kids and yourself from monsters**, using only your **flashlight**.  
